@@ -6,3 +6,17 @@ In this project, we will build an app that can covert a number between different
 
 ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/ConvertNumber/image2.png)
 
+Note that the `Listpicker1` will have three strings: Binary, Decimal and Hexadecimal.
+
+* Add the following blocks to implement the above step:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/ConvertNumber/image3.png)
+
+* **Setting up the blocks after an option is picked**: Note that we have three options under the list. To handle three options we need to have three _blocks_. In other words, we need to have three `if` statements. Drag new blogs and arrange them in the following fashion:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/ConvertNumber/image4.png)
+
+* Fill up the empty blocks:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/ConvertNumber/image5.png)
+

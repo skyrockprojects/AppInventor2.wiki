@@ -39,6 +39,59 @@ Leave all other properties to their default values.
 
 6. Set the title of Screen1 to 'Hello App Inventor'.
 
-This is the end of setting the UI for our first app.
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image7.png)
+
+This is the end of setting the UI for our first app. This is how the end result should look like:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image8.png)
+
 
 ---
+
+### 2. Creating blocks
+
+1. Click on 'Blocks'. You will be taken to a block editor page. Drag the blocks and arrange them in the following fashion:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image9.png)
+
+That's it! Your first app is complete. Now you need to check out how your app looks in a phone device.
+
+---
+
+### 3. Exporting the app to an emulator
+
+You can either use an Android device to export the app to. Or an easier way is to use an Emulator. Emulator basically emulates (almost) all the functionalities of an android device. 
+
+Click on 'Connect' and then click on 'Emulator'.
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image10.png)
+
+Make sure you have Emulator already installed on your laptop. If it is installed correctly, it will start and show the launch screen:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image11.png)
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image12.png)
+
+Once it is launched correctly, you can unlock it:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image13.png)
+
+You should see the app you just created on the screen:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image14.png)
+
+It takes a while before the app is launched:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image15.png)
+
+Once the app is launched, you should see something like:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image16.png)
+
+Click on the button and you should see a hello message:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image17.png)
+
+---
+
+Congratulations! You just built your (maybe first) app using AppInventor!

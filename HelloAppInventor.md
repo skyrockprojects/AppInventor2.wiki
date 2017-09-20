@@ -9,12 +9,14 @@ You should see an empty screen like so:
 ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image2.png)
 
 4. Add a new button to the screen. Use the following settings:
+
 | Property        | Value       |
-| ------------- |:-------------:|
+| ------------- |-------------:|
 | Background color      | Green |
 | Font size      | 30      |
 | Button text | Please press      |
 | Width | Fill parent      |
 
 Leave all other properties to their default values.
+
 ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image4.png)

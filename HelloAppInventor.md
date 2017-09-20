@@ -1,11 +1,12 @@
-### 1. Register your account
-
+#### Follow these steps:
 1. Go to http://ai2.appinventor.mit.edu/ and register your account if you haven't done so already.
 2. Click on 'Start New Project'.
 3. Type in the project name like so:
+
 ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image1.png)
 
 You should see an empty screen like so:
+
 ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image2.png)
 
 4. Add a new button to the screen. Use the following settings:
@@ -20,3 +21,16 @@ You should see an empty screen like so:
 Leave all other properties to their default values.
 
 ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image4.png)
+
+5. Add a new label and set its properties as shown:
+
+| Property        | Value       |
+| ------------- |-------------:|
+| Font size      | 30      |
+| Label text | "" (empty field, we will use a different setting to set the field)      |
+| Width | Fill parent      |
+
+Leave all other properties to their default values.
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/HelloAppInventor/image5.png)
+

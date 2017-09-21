@@ -57,7 +57,7 @@ When the screen launches, the app should select a random number and set it as fi
 
   * There are three possible scenarios: number guessed is less than, equal to or greater than the password. To handle with each scenario, we will use an `if else` code block:
 
-  ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/GuessaNumber/image12.png)
+  ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/GuessaNumber/image13.png)
 
   * **If guess is equal to password**: Set `Label2` text to `Congratulations!`
 

@@ -58,3 +58,35 @@ When the screen launches, the app should select a random number and set it as fi
   * There are three possible scenarios: number guessed is less than, equal to or greater than the password. To handle with each scenario, we will use an `if else` code block:
 
   ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/GuessaNumber/image12.png)
+
+  * **If guess is equal to password**: Set `Label2` text to `Congratulations!`
+
+  ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/GuessaNumber/image14.png)
+
+  * **If guess is greater than password**: Set `max` to the number guessed. Display the range.
+
+  ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/GuessaNumber/image15.png)
+
+  * **If guess is smaller than password**: Set `min` to the number guessed. Display the range.
+
+  ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/GuessaNumber/image16.png)
+
+---
+
+### Testing the app
+
+Congratulations on completing third app of this program!
+
+Let's test the app using the emulator now:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/GuessaNumber/image18.png)
+
+My guess is 44 here:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/GuessaNumber/image20.png)
+
+The password is greater than 44 it seems:
+
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/GuessaNumber/image21.png)
+
+Keep on trying until you get the password right. 

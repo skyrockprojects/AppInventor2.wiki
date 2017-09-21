@@ -118,6 +118,6 @@ Here's what the completed app should look like:
 
 Punch in the weight and height. Click `Calculate BMI` and you should see something like:
 
-![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/BMI_Calculator/image20.png)
+![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/BMI_Calculator/image21.png)
 
 ---

@@ -52,12 +52,6 @@ Again, before we start arranging blocks, take a step back and think about what a
 
 You should ask questions like:
 
-* What kind of input is allowed from user? Alphanumeric? Numbers only? Alphabets only? Email?
-
-In this case, we need numbers as inputs for our text boxes. Hence we use the following block scheme:
-
-![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/BMI_Calculator/image6.png)
-
 * What happens when the button is clicked? We need a block to handle the logic for when the button is clicked like so:
 
 ![](https://github.com/skyrockprojects/AppInventor2/blob/master/Asset/BMI_Calculator/image7.png)

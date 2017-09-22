@@ -6,6 +6,7 @@ Let's start with learning how to make simple apps using MIT App Inventor 2. Refe
 * [Using Different Number Systems](https://github.com/skyrockprojects/AppInventor2/wiki/Using-Different-Number-Systems)
 * [Guess the Number](https://github.com/skyrockprojects/AppInventor2/wiki/Guess-the-Number)
 * [BMI Calculator](https://github.com/skyrockprojects/AppInventor2/wiki/BMI-Calculator)
+* [Mole Mash](https://github.com/skyrockprojects/AppInventor2/wiki/Mole-Mash)
 
 ***
  

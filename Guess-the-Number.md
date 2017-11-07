@@ -8,13 +8,13 @@ This is a game based app. A random number between 1 and 100 is chosen by the app
 
 We want to have the following elements in the layout:
 
-| Component     | Name    | Value/Use |
-| :------------- | :------------- | :--------- |
-| Label       | Label1       |    Please enter a number (1~100)    |
-| TextBox       | txbNum       |    Number will be input here    |
-| Button       | btnEnter       |    Enter    |
-| Label       | lblResult       |    To display result    |
-| HorizontalArrangement       | HorizontalArrangement1       |    To put two components in a row    |
+| Component     | Value/Use |
+| :------------- | :--------- |
+| Label       | Please enter a number (1~100)    |
+| TextBox       | Number will be input here    |
+| Button       | Enter    |
+| Label       | To display result    |
+| HorizontalArrangement       | To put two components in a row    |
 
 Images for adding the above components are shown below:
 
